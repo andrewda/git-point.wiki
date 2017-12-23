@@ -4,7 +4,7 @@
 
 **Travis Status:** Green
 
-**Diff:** https://github.com/andrewda/git-point/commit/49998ec90dc98406bb7263beb4fbcffc625e27d3
+**Diff:** https://github.com/andrewda/git-point/commit/b37a269258e7166bd1c4574e806af82f0704a0da
 
 ## File types
 
