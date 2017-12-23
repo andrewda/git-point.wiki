@@ -1,10 +1,10 @@
 # Manual lint removal results
 
-**Travis Build:** https://travis-ci.org/gitpoint/git-point/builds/320128334
+**Travis Build:** https://travis-ci.org/andrewda/git-point/builds/320490412
 
 **Travis Status:** Green
 
-**Diff:** https://github.com/gitpoint/git-point/commit/dc2f8ad7e3f22ee01002e71aef977a3fee473693
+**Diff:** https://github.com/andrewda/git-point/commit/49998ec90dc98406bb7263beb4fbcffc625e27d3
 
 ## File types
 
